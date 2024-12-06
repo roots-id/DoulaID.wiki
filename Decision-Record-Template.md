@@ -1,9 +1,14 @@
+> [!NOTE]
+> _The Decision Record Template provides a standardized way to document decisions throughout the project's lifecycle. Capturing the context and decision  rationale ensures the team has a reference point for understanding why certain choices were made and how they affect the current and future state of the project. This template encourages transparency, reduces knowledge silos, and aids in more efficient onboarding and maintenance by providing a historical log of decisions and their trade-offs._  
+> 
+> **To create a new Decision record, create a new page on the wiki; the name must be "DR:####-<Title>" (e.g., DR0001-Test framework selection). Then, copy the template below and fill it out accordingly.**
+
 # Decision Record: [Short Title]
 
 - **Date:** YYYY-MM-DD
 - **Status:** Accepted / Deprecated / Rejected / superseded by [xxx](yyyymmdd-xxx.md)]
 - **Deciders:** [List decision makers]
-- **Tags:** [Optional: e.g., #architecture, #security, #testing, other]
+- **Tags:** [Optiopnal. e.g., #architecture, #security, #testing, other]
 
 ## Context
 
@@ -36,9 +41,6 @@ _Tasks that must be completed due to this decision (e.g., documentation updates,
 ## Related Artifacts [Optional]
 
 _Link to related documentation, issues, pull requests, or other relevant materials._
-- _[Issue #XXX](https://github.com/roots-id/DoulaID/issues/_)_  
-- _[Design Doc](https://link-to-design-doc)_  
-- _[Related DR: #0012 - "Choosing a Framework for X"](https://github.com/roots-id/DoulaID/wiki/_)_
 
 ## Revisions [Optional]
 
