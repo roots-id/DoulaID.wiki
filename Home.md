@@ -1,0 +1,3 @@
+Welcome to the DoulaID wiki!
+
+DoulaID is a RootsID-driven concept application that leverages KERI/ACDC and vLEI to streamline credentialing for professional doulas in the Maryland healthcare system. By integrating verifiable credentials, governance frameworks, and open standard identity protocols, DoulaID enables doulas to manage their training certifications. This solution simplifies complex administrative workflows, strengthens data integrity, and improves maternal health outcomes in underserved communities.
