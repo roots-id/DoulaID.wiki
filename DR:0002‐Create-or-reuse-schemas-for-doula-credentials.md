@@ -1,7 +1,7 @@
 **Decision Record: Create or reuse schemas for doula credentials**  
 **Date:** 2024-12-06  
 **Status:** Accepted  
-**Deciders:** DoulaID Technical Team   
+**Deciders:** AS, EG, HS, LB, TB   
 **Tags:** #credentials, #schema, #vlei
 
 **Context**  
