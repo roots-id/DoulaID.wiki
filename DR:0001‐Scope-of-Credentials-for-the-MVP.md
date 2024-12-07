@@ -1,7 +1,7 @@
 **Decision Record: Scope of Credentials for the MVP**  
 **Date:** 2024-12-06  
 **Status:** Accepted  
-**Deciders:** DoulaID Technical Team   
+**Deciders:** AS, EG, HS, LB, TB  
 **Tags:** #scope, #credentials, #mvp
 
 **Context**  
