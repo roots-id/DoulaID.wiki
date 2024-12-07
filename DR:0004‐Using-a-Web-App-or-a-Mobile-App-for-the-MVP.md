@@ -1,7 +1,7 @@
 **Decision Record: Using a Web App or a Mobile App for the MVP**  
 **Date:** 2024-12-06  
 **Status:** Accepted  
-**Deciders:** DoulaID Technical Team   
+**Deciders:** AS, EG, HS, LB, TB   
 **Tags:** #mvp, #frontend
 
 **Context**  
