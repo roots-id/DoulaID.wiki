@@ -1,7 +1,7 @@
 **Decision Record: Data Storage and Document Handling**  
 **Date:** 2024-12-06  
 **Status:** Accepted  
-**Deciders:** DoulaID Technical Team   
+**Deciders:** AS, EG, HS, LB, TB   
 **Tags:** #data, #privacy, #mvp
 
 **Context**  
