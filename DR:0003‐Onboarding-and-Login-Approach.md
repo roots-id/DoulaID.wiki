@@ -1,7 +1,7 @@
 **Decision Record: Onboarding and Login Approach**  
 **Date:** 2024-12-06  
 **Status:** Open (further refinement needed)  
-**Deciders:** DoulaID Technical Team   
+**Deciders:** AS, EG, HS, LB, TB   
 **Tags:** #authentication, #onboarding, #ux
 
 **Context**  
